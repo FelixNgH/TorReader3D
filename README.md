@@ -16,11 +16,20 @@ A lightweight 3D viewer for architects and engineers. Open SketchUp, GLB and IFC
 - **Smooth navigation** that stays light on ordinary laptops.
 - **Measure** distance, edge length, area and angle with point snapping.
 - **Section, hide, isolate**, export GLB and screenshots.
+- **Large IFC models** (1 GB tested) — converted once and cached, so they reopen fast.
+- **Elevations** — generate building elevations and export them to DXF.
 
 ## Download
-Get `TorReader3D-…-win64-setup.exe` from [torreader.cloud](https://torreader.cloud) or [Releases](https://github.com/FelixNgH/TorReader3D/releases/latest). Windows 10/11, 64-bit.
+Get `TorReader3D-0.2.4-portable-win64.zip` from [Releases](https://github.com/FelixNgH/TorReader3D/releases/latest) or [torreader.cloud](https://torreader.cloud), unzip and run `TorReader 3D.exe` — no install. Windows 10/11, 64-bit.
+
+## Source code
+This repository publishes the application shell: the viewer UI (`viewer/`) and the Tauri desktop
+wrapper (`app-tauri/`), MIT licensed ([LICENSE](LICENSE)). The IFC-to-GLB converter, the elevation
+generator and the SketchUp model processor are closed, so the source does not build on its own —
+use the free binaries from [Releases](https://github.com/FelixNgH/TorReader3D/releases/latest).
+Third-party components: three.js (MIT), web-ifc (MPL-2.0) — see `viewer/vendor/` and `app-tauri/src-tauri/THIRD-PARTY-NOTICES.txt`.
 
 ## Feedback
 [TorReader Discord](https://discord.gg/GMQYM59rAt) → **#feedback-3d**.
 
-More apps: [torreader.cloud](https://torreader.cloud) — TorReader PDF · TorSlides · TorVerse · TorReader 3D. © B&B Creations.
+By **Felix Nguyen Huy ([@FelixNgH](https://github.com/FelixNgH))** · [torreader.cloud](https://torreader.cloud) · © 2026 Torreader.cloud

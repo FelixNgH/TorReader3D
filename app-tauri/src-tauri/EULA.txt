@@ -1,0 +1,144 @@
+END-USER LICENCE AGREEMENT
+TorReader GLB
+
+Publisher: TorReader.cloud
+Version 1.0 — effective 25 August 2026
+
+IMPORTANT — READ CAREFULLY. By installing, copying, or using TorReader GLB
+("the Software") you agree to be bound by this Agreement. If you do not agree,
+do not install or use the Software.
+
+--------------------------------------------------------------------------
+1. DEFINITIONS
+
+"Publisher" means TorReader.cloud, the owner of the Software.
+"Software" means the TorReader GLB application, its converter component, all
+accompanying files, and any updates supplied to you.
+"You" means the individual or legal entity that installs or uses the Software.
+
+--------------------------------------------------------------------------
+2. LICENCE GRANT
+
+Subject to your compliance with this Agreement, the Publisher grants you a
+non-exclusive, non-transferable, revocable licence to install and use the
+Software for your own internal or commercial design work.
+
+Unless your purchase confirmation states otherwise, this licence covers use by
+one named user, on any number of devices that user personally operates.
+
+--------------------------------------------------------------------------
+3. RESTRICTIONS
+
+You may not:
+  (a) sell, rent, lease, sublicense, lend, or otherwise distribute the Software
+      or make it available to third parties;
+  (b) remove, obscure, or alter any copyright, trademark, or licence notice;
+  (c) reverse engineer, decompile, or disassemble the Software, except to the
+      extent that applicable law expressly permits this despite this limitation;
+  (d) use the Software to develop a competing product;
+  (e) circumvent any licensing, activation, or usage-limit mechanism.
+
+Section 3(c) does not restrict your rights in respect of the third-party
+open-source components listed in Section 6, which remain governed by their own
+licences.
+
+--------------------------------------------------------------------------
+4. OWNERSHIP
+
+The Software is licensed, not sold. The Publisher retains all right, title, and
+interest in the Software, including all intellectual property rights. This
+Agreement grants you no rights other than those expressly stated.
+
+--------------------------------------------------------------------------
+5. YOUR CONTENT
+
+Files you open, convert, or export with the Software remain entirely yours. The
+Software processes them locally on your device and does not transmit them to the
+Publisher or to any third party. The Publisher claims no rights over them.
+
+--------------------------------------------------------------------------
+6. THIRD-PARTY COMPONENTS
+
+The Software includes the following open-source components, each licensed under
+its own terms. Those terms prevail over this Agreement in respect of those
+components. Full licence texts are provided in THIRD-PARTY-NOTICES.txt.
+
+  OpenSKP                      MIT             (c) 2024-2026 Ahsan Mehmood
+  miniz                        MIT             (c) 2013-2014 RAD Game Tools and
+                                               Valve Software; (c) 2010-2014
+                                               Rich Geldreich and Tenacious
+                                               Software LLC
+  TinyGLTF                     MIT             (c) 2017 Syoyo Fujita,
+                                               Aurelien Chatelain and contributors
+  nlohmann/json                MIT             (c) 2013-2019 Niels Lohmann
+  stb_image, stb_image_write   MIT or Public   (c) Sean Barrett
+                               Domain (dual)
+  three.js r160                MIT             (c) 2010-2023 Three.js Authors
+  Tauri                        MIT / Apache-2.0 (c) Tauri Programme within
+                                               The Commons Conservancy
+
+The Software uses the Microsoft Edge WebView2 Runtime already present on your
+system. It is not redistributed with the Software and remains subject to
+Microsoft's own terms.
+
+--------------------------------------------------------------------------
+7. TRADEMARKS AND INDEPENDENCE
+
+SketchUp and SKP are trademarks of Trimble Inc. glTF is a trademark of The
+Khronos Group Inc. These names are used only to describe file-format
+compatibility.
+
+TorReader GLB is not affiliated with, endorsed by, or sponsored by Trimble Inc.
+or The Khronos Group Inc. The .skp reader is OpenSKP, an independent open-source
+implementation created by reverse engineering the file format. No SketchUp
+software development kit is used in, or distributed with, the Software.
+
+--------------------------------------------------------------------------
+8. NO WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+The Publisher does not warrant that conversion or export will be complete or
+accurate for every input file. You are responsible for checking the output
+before relying on it. Keep backups of your original files.
+
+--------------------------------------------------------------------------
+9. LIMITATION OF LIABILITY
+
+To the maximum extent permitted by law, the Publisher shall not be liable for
+any indirect, incidental, special, consequential, or punitive damages, or for
+loss of profits, data, or business, arising out of or relating to the Software.
+
+The Publisher's total aggregate liability under this Agreement shall not exceed
+the amount you paid for the Software in the twelve months preceding the claim.
+
+Nothing in this Agreement excludes liability that cannot lawfully be excluded.
+
+--------------------------------------------------------------------------
+10. TERM AND TERMINATION
+
+This Agreement takes effect when you first install or use the Software and
+continues until terminated. It terminates automatically if you breach any of its
+terms. On termination you must stop using the Software and remove all copies.
+Sections 4, 5, 7, 8, 9, and 11 survive termination.
+
+--------------------------------------------------------------------------
+11. GENERAL
+
+This Agreement is governed by the laws of the Socialist Republic of Vietnam,
+without regard to conflict-of-law rules.
+
+If any provision is held unenforceable, the remaining provisions stay in force.
+
+This Agreement is the entire agreement between you and the Publisher concerning
+the Software and supersedes any prior understanding.
+
+--------------------------------------------------------------------------
+12. CONTACT
+
+TorReader.cloud
+https://torreader.cloud
+
+Copyright (c) 2026 TorReader.cloud. All rights reserved.

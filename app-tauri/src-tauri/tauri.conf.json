@@ -1,0 +1,62 @@
+{
+  "productName": "TorReader 3D",
+  "version": "0.2.4",
+  "identifier": "cloud.torreader.reader3d",
+  "build": {
+    "beforeBuildCommand": "node ../tools_ai/tr3d_stage_release.mjs",
+    "frontendDist": "../../target/torreader-024-ui"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "TorReader 3D 0.2.4",
+        "width": 1600,
+        "height": 950,
+        "dragDropEnabled": true,
+        "devtools": true
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: asset: http://asset.localhost; connect-src 'self' ipc: http://ipc.localhost asset: http://asset.localhost blob: data:",
+      "assetProtocol": {
+        "enable": true,
+        "scope": [
+          "**"
+        ]
+      },
+      "dangerousDisableAssetCspModification": true
+    },
+    "withGlobalTauri": true
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "nsis"
+    ],
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "../../viewer/brand/logo-3d.ico"
+    ],
+    "publisher": "TorReader.cloud",
+    "copyright": "Copyright (c) 2026 TorReader.cloud. All rights reserved.",
+    "resources": {
+      "EULA.txt": "EULA.txt",
+      "THIRD-PARTY-NOTICES.txt": "THIRD-PARTY-NOTICES.txt",
+      "../../tools_ai/tr3d_elevations.mjs": "tools_ai/tr3d_elevations.mjs",
+      "../../tools_ai/ifc2glb.mjs": "tools_ai/ifc2glb.mjs",
+      "../../tools_ai/web-ifc/web-ifc-api-node.js": "tools_ai/web-ifc/web-ifc-api-node.js",
+      "../../tools_ai/web-ifc/web-ifc-node.wasm": "tools_ai/web-ifc/web-ifc-node.wasm",
+      "../../tools_ai/web-ifc/LICENSE.md": "tools_ai/web-ifc/LICENSE.md",
+      "../../tools_ai/render_tr3d_key_plan.py": "tools_ai/render_tr3d_key_plan.py",
+      "../../viewer/tr3d-elevation-worker.js": "viewer/tr3d-elevation-worker.js",
+      "../../viewer/tr3d-elevation.js": "viewer/tr3d-elevation.js"
+    },
+    "licenseFile": "EULA.txt",
+    "externalBin": [
+      "bin/skpgrind"
+    ],
+    "shortDescription": "TorReader 3D - lightweight 3D viewer",
+    "longDescription": "View, measure and section 3D models. Convert SketchUp (.skp) to GLB."
+  }
+}

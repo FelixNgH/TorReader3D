@@ -1,0 +1,16 @@
+@import url("../brand/tokens.css");
+@import url("../brand/fonts.css");
+:root{
+  --bg: var(--bb-bg);  --bg-alt: var(--bb-panel);  --desk-bg: var(--bb-canvas);
+  --fg: var(--bb-fg);  --fg-dim: var(--bb-muted);  --border: var(--bb-line);
+  --accent: var(--bb-c-txt);  --accent-btn: var(--bb-c-btn);  --accent-on: var(--bb-c-on);
+  --tint: var(--bb-c-tint);  --focus: var(--bb-c-ring);
+  --sel-bg: var(--bb-c-tint);  --hover-bg: var(--bb-hover);  --warn-bg: var(--bb-bg);
+  --danger: #B42318;  /* bb-ok: màu cảnh báo/xoá, không có trong bộ token */
+  --slider: var(--bb-line);  --slider-hover: var(--bb-muted);  --slider-active: var(--bb-c-txt);
+  --radius: var(--bb-r-sm);  --radius-lg: var(--bb-r);  --radius-pill: var(--bb-r-pill);
+  --font: var(--bb-font-body);  --font-disp: var(--bb-font-disp);  --mono: var(--bb-font-mono);
+  --topbar-h:46px; --left-w:340px; --right-w:260px; --hint-h:22px; --status-h:24px;
+}
+:root[data-bb-mode="dark"]{ --danger:#F97066; /* bb-ok */ }
+:root[data-bb-mode="hc"]{ --danger:#FFFFFF; /* bb-ok */ --slider: var(--bb-line); }

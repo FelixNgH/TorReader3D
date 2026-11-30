@@ -1,0 +1,11 @@
+{
+  "name": "torreader-3d",
+  "version": "0.2.4",
+  "private": true,
+  "scripts": {
+    "tauri": "tauri"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "2.12.6"
+  }
+}

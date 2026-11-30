@@ -1,0 +1,26 @@
+web-ifc
+=======
+Version : 0.0.66
+Package : web-ifc@0.0.66 (npm)
+Source  : https://registry.npmjs.org/web-ifc/-/web-ifc-0.0.66.tgz
+Upstream: https://github.com/ThatOpen/engine_web-ifc (tag 0.66)
+License : Mozilla Public License 2.0 (MPL-2.0), see LICENSE.md
+
+Files bundled
+-------------
+web-ifc-api.js  ES module build (package/web-ifc-api.js), browser target
+web-ifc.wasm    single-thread WASM binary (package/web-ifc.wasm)
+LICENSE.md      MPL-2.0 text (upstream tag 0.66; not shipped inside the npm tarball)
+
+Notes
+-----
+- web-ifc-api.js is the ESM bundle (esbuild format=esm, __WASM_PATH__="./web-ifc").
+- Multi-thread files (web-ifc-mt.wasm, web-ifc-mt.worker.js) are intentionally not bundled.
+- License file SHA-256: 1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5
+
+Usage
+-----
+import { IfcAPI } from "./vendor/web-ifc/web-ifc-api.js";
+const ifcApi = new IfcAPI();
+ifcApi.SetWasmPath("./vendor/web-ifc/", true);
+await ifcApi.Init();

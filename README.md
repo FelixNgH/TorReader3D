@@ -15,9 +15,9 @@ A lightweight 3D viewer for architects and engineers. Open SketchUp, GLB and IFC
 - **Convert OBJ, FBX, DAE and STL** to GLB.
 - **Smooth navigation** that stays light on ordinary laptops.
 - **Measure** distance, edge length, area and angle with point snapping.
-- **Section, hide, isolate**, export GLB and screenshots.
+- **Section, hide, isolate**, export GLB,screenshots and export them to Autocad DXF.
 - **Large IFC models** (1 GB tested) — converted once and cached, so they reopen fast.
-- **Elevations** — generate building elevations and export them to DXF.
+- **Elevations** — generate building elevations and export them to AutoCad DXF.
 
 ## Download
 Get `TorReader3D-0.2.4-portable-win64.zip` from [Releases](https://github.com/FelixNgH/TorReader3D/releases/latest) or [torreader.cloud](https://torreader.cloud), unzip and run `TorReader 3D.exe` — no install. Windows 10/11, 64-bit.

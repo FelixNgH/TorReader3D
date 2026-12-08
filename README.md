@@ -1,8 +1,8 @@
 <p align="center"><img src="docs/logo.png" alt="TorReader 3D" width="120"></p>
 <h1 align="center">TorReader 3D</h1>
 <p align="center">
-  <a href="https://github.com/FelixNgH/TorReader3D/releases/latest"><img src="https://img.shields.io/github/v/release/FelixNgH/TorReader3D" alt="Release"></a>
-  <a href="https://github.com/FelixNgH/TorReader3D/releases"><img src="https://img.shields.io/github/downloads/FelixNgH/TorReader3D/total" alt="Downloads"></a>
+  <a href="https://github.com/FelixNgH/TorReader3D/releases/latest"><img src="https://raw.githubusercontent.com/FelixNgH/TorReader3D/badges/release.svg" alt="Release"></a>
+  <a href="https://github.com/FelixNgH/TorReader3D/releases"><img src="https://raw.githubusercontent.com/FelixNgH/TorReader3D/badges/downloads.svg" alt="Downloads"></a>
   <img src="https://img.shields.io/badge/platform-Windows-blue" alt="Platform">
   <a href="https://discord.gg/GMQYM59rAt"><img src="https://img.shields.io/badge/Discord-join-5865F2" alt="Discord"></a>
 </p>
